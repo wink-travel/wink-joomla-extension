@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+    <fieldset name="wink_config" label="COM_WINK_FIELDSET_WINK_CONFIG">
+
+        <field
+            name="client_id"
+            type="text"
+            label="COM_WINK_FIELD_CLIENT_ID_LABEL"
+            description="COM_WINK_FIELD_CLIENT_ID_DESC"
+            default=""
+            size="80"
+            required="false"
+            filter="string"
+        />
+
+        <field
+            name="client_secret"
+            type="password"
+            label="COM_WINK_FIELD_CLIENT_SECRET_LABEL"
+            description="COM_WINK_FIELD_CLIENT_SECRET_DESC"
+            default=""
+            size="80"
+            required="false"
+            filter="string"
+        />
+
+        <field
+            name="environment"
+            type="list"
+            label="COM_WINK_FIELD_ENVIRONMENT_LABEL"
+            description="COM_WINK_FIELD_ENVIRONMENT_DESC"
+            default="production"
+            required="true"
+            filter="word"
+        >
+            <option value="production">COM_WINK_ENV_PRODUCTION</option>
+            <option value="staging">COM_WINK_ENV_STAGING</option>
+        </field>
+
+    </fieldset>
+</form>

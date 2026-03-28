@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="system" version="4.0" method="upgrade">
+    <name>plg_system_wink</name>
+    <author>Wink Travel</author>
+    <authorEmail>support@wink.travel</authorEmail>
+    <authorUrl>https://wink.travel</authorUrl>
+    <creationDate>2025-01-01</creationDate>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_WINK_DESCRIPTION</description>
+    <namespace path="src">Joomla\Plugin\System\Wink</namespace>
+    <files>
+        <filename plugin="wink">wink.php</filename>
+        <folder>src</folder>
+    </files>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_system_wink.ini</language>
+        <language tag="en-GB">en-GB/plg_system_wink.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic" label="PLG_SYSTEM_WINK_FIELDSET_BASIC">
+                <field
+                    name="environment"
+                    type="list"
+                    label="PLG_SYSTEM_WINK_FIELD_ENVIRONMENT_LABEL"
+                    description="PLG_SYSTEM_WINK_FIELD_ENVIRONMENT_DESC"
+                    default="production"
+                >
+                    <option value="production">PLG_SYSTEM_WINK_ENV_PRODUCTION</option>
+                    <option value="staging">PLG_SYSTEM_WINK_ENV_STAGING</option>
+                </field>
+
+                <field
+                    name="client_id"
+                    type="text"
+                    label="PLG_SYSTEM_WINK_FIELD_CLIENT_ID_LABEL"
+                    description="PLG_SYSTEM_WINK_FIELD_CLIENT_ID_DESC"
+                    default=""
+                    size="80"
+                />
+
+                <field
+                    name="inject_app_loader"
+                    type="radio"
+                    label="PLG_SYSTEM_WINK_FIELD_INJECT_APP_LOADER_LABEL"
+                    description="PLG_SYSTEM_WINK_FIELD_INJECT_APP_LOADER_DESC"
+                    layout="joomla.form.field.radio.switcher"
+                    default="1"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+
+                <field
+                    name="load_css"
+                    type="radio"
+                    label="PLG_SYSTEM_WINK_FIELD_LOAD_CSS_LABEL"
+                    description="PLG_SYSTEM_WINK_FIELD_LOAD_CSS_DESC"
+                    layout="joomla.form.field.radio.switcher"
+                    default="1"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

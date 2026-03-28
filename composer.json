@@ -1,0 +1,41 @@
+{
+  "name": "wink-travel/joomla-extension",
+  "description": "Wink Travel Joomla 4/5 extension — system plugin, content plugin, and admin component",
+  "type": "project",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Wink Travel",
+      "email": "support@wink.travel",
+      "homepage": "https://wink.travel"
+    }
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Joomla\\Plugin\\System\\Wink\\": "plugins/system/wink/src/",
+      "Joomla\\Plugin\\Content\\Wink\\": "plugins/content/wink/src/",
+      "Joomla\\Component\\Wink\\Administrator\\": "components/com_wink/administrator/components/com_wink/src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Wink\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "test:unit": "phpunit --testsuite=Unit",
+    "test:integration": "phpunit --testsuite=Integration",
+    "test:coverage": "phpunit --coverage-html coverage/"
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}

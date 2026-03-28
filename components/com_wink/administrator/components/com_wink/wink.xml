@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="component" version="4.0" method="upgrade">
+    <name>com_wink</name>
+    <author>Wink Travel</author>
+    <authorEmail>support@wink.travel</authorEmail>
+    <authorUrl>https://wink.travel</authorUrl>
+    <creationDate>2025-01-01</creationDate>
+    <version>1.0.0</version>
+    <description>COM_WINK_DESCRIPTION</description>
+    <namespace path="src">Joomla\Component\Wink</namespace>
+
+    <install>
+        <sql>
+            <!-- No database tables required for this component. -->
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <!-- No database tables to remove. -->
+        </sql>
+    </uninstall>
+
+    <administration>
+        <menu link="index.php?option=com_wink" view="config" img="class:wink">
+            COM_WINK_MENU
+        </menu>
+        <submenu>
+            <menu link="index.php?option=com_wink&amp;view=config">COM_WINK_SUBMENU_CONFIG</menu>
+        </submenu>
+        <files folder="administrator/components/com_wink">
+            <filename>wink.php</filename>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+        <languages folder="administrator/components/com_wink/language">
+            <language tag="en-GB">en-GB/com_wink.ini</language>
+            <language tag="en-GB">en-GB/com_wink.sys.ini</language>
+        </languages>
+    </administration>
+
+    <config>
+        <fields name="params">
+            <fieldset name="component">
+                <field
+                    name="client_id"
+                    type="text"
+                    label="COM_WINK_FIELD_CLIENT_ID_LABEL"
+                    description="COM_WINK_FIELD_CLIENT_ID_DESC"
+                    default=""
+                    size="80"
+                />
+                <field
+                    name="client_secret"
+                    type="password"
+                    label="COM_WINK_FIELD_CLIENT_SECRET_LABEL"
+                    description="COM_WINK_FIELD_CLIENT_SECRET_DESC"
+                    default=""
+                    size="80"
+                />
+                <field
+                    name="environment"
+                    type="list"
+                    label="COM_WINK_FIELD_ENVIRONMENT_LABEL"
+                    description="COM_WINK_FIELD_ENVIRONMENT_DESC"
+                    default="production"
+                >
+                    <option value="production">COM_WINK_ENV_PRODUCTION</option>
+                    <option value="staging">COM_WINK_ENV_STAGING</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

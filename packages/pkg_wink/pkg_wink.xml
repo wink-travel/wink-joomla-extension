@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="package" version="4.0" method="upgrade">
+    <name>Wink Travel</name>
+    <packagename>pkg_wink</packagename>
+    <author>Wink Travel</author>
+    <authorEmail>support@wink.travel</authorEmail>
+    <authorUrl>https://wink.travel</authorUrl>
+    <creationDate>2025-01-01</creationDate>
+    <version>1.0.0</version>
+    <description>PKG_WINK_DESCRIPTION</description>
+    <pkgversion>1.0.0</pkgversion>
+    <files folder="packages">
+        <file type="plugin" id="system_wink" group="system">plg_system_wink.zip</file>
+        <file type="plugin" id="content_wink" group="content">plg_content_wink.zip</file>
+        <file type="component" id="com_wink">com_wink.zip</file>
+    </files>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/pkg_wink.ini</language>
+    </languages>
+    <scriptfile>pkg_wink.php</scriptfile>
+</extension>
